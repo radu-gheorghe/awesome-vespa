@@ -140,6 +140,7 @@ Unofficial, but curated list of Vespa.ai resources
 * [awesome-information-retrieval](https://github.com/harpribot/awesome-information-retrieval)
 * [awesome-search](https://github.com/frutik/awesome-search)
 * [AI-Powered Search book](https://aipoweredsearch.com/)
+* [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 # Misc
 * [Notes on Vespa](https://www.jocas.lt/notes/)
